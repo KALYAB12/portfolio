@@ -1,0 +1,162 @@
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+.home p {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #111;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between; /* sirreeffame */
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1e293b;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    padding: 5px;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: #facc15;
+}
+
+/* underline animation */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #facc15;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Header Section */
+header {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* About & Projects Sections */
+section {
+    padding: 40px;
+    max-width: 800px;
+    margin: 20px auto; /* sirreeffame */
+    background-color: #1e293b;
+    border-radius: 12px;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Project links */
+.project h3 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.project h3 a:hover {
+    color: #007bff;
+}
+
+/* Project cards */
+.project-card {
+    border-left: 4px solid #38bdf8;
+    padding: 15px;
+    margin-top: 15px;
+    background: #0f172a;
+}
+
+.project {
+    border-left: 4px solid #38bdf8;
+    padding: 15px;
+    margin-top: 15px;
+    background: #0f172a;
+}
+
+/* Extra info */
+.extra-info {
+    margin-bottom: 30px;
+    padding: 30px;
+    font-size: 30px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 50px 20px;
+    background-color: #0f172a;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc; /* sirreeffame */
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btn-submit {
+    padding: 12px;
+    background-color: yellow;
+    color: green;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-submit:hover {
+    background-color: #e6ff00; /* sirreeffame */
+}
